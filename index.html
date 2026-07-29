@@ -8,14 +8,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <!-- Scroll Progress Bar -->
-    <div id="scroll-progress"></div>
-
-    <!-- Back to Top Button -->
+    <div id="scroll-progress"></div
     <button id="back-to-top" title="Kembali ke atas">↑</button>
-
-    <!-- Dark/Light Mode Toggle -->
     <button id="theme-toggle" title="Ganti tema">🌙</button>
 
     <header>
@@ -37,8 +31,6 @@
             <h1>Nauval <span class="blue-text">(Yagami)</span></h1>
             <p class="status">Pelajar SMKS DHARMA BAHARI 02 SURABAYA</p>
             <p class="relationship">💔 Status: <span class="jomblo">Jomblo</span></p>
-
-            <!-- Typing Animation -->
             <p class="typing-wrapper">Gw itu: <span id="typing-text" class="typing-anim"></span></p>
 
             <div class="socmed">
@@ -47,8 +39,6 @@
             </div>
         </div>
     </header>
-
-    <!-- About Section -->
     <section class="about-me" id="about">
         <div class="container">
             <h2>About Gweh 👤</h2>
@@ -57,8 +47,6 @@
                 Saat ini gw lagi menempuh pendidikan di <b>SMKS DHARMA BAHARI 02 SURABAYA, kelas 10 TKJ 1</b>.
                 GW itu orangnya pemalas, suka teledor, suka makan, dan gtw
             </p>
-
-            <!-- Personal Info Cards -->
             <div class="personal-info">
                 <ul>
                     <li><strong>📍 Alamat:</strong> Surabaya, Jawa Timur</li>
@@ -71,8 +59,6 @@
             <p class="status-joke">Status: Jomblo 💔</p>
         </div>
     </section>
-
-    <!-- Skills Stats Section -->
     <section class="skills-table" id="skills">
         <div class="container">
             <h2>Statistik Kemampuan 📊</h2>
@@ -97,8 +83,6 @@
                     <tr><td>Web FO</td><td class="grade-a">SS</td><td>Pemula king</td></tr>
                 </tbody>
             </table>
-
-            <!-- Skill Bars (NEW) -->
             <h2 style="margin-top:40px;">Skill Progress 🚀</h2>
             <div class="skill-bars">
                 <div class="skill-item">
@@ -124,8 +108,6 @@
             </div>
         </div>
     </section>
-
-    <!-- Hobi & Keahlian -->
     <section class="info-section" id="hobi">
         <h2>Hobi & Keahlian 🎯</h2>
         <div class="grid-box">
@@ -161,8 +143,6 @@
             </div>
         </div>
     </section>
-
-    <!-- Projects Section (NEW) -->
     <section class="info-section" id="projects">
         <h2>Project Gw 🛠️</h2>
         <div class="grid-box">
@@ -193,8 +173,6 @@
             </div>
         </div>
     </section>
-
-    <!-- Contact Section (NEW) -->
     <section class="contact-section" id="contact">
         <div class="container">
             <h2>Hubungi Gw 📬</h2>
@@ -228,33 +206,23 @@
         <p>Created by <strong>Nauval</strong> &copy; 2026 | Made with ❤️ & ☕</p>
         <p class="footer-sub">Dari Surabaya untuk dunia 🌏</p>
     </footer>
-
     <script>
-        // === Scroll Progress Bar ===
         window.addEventListener('scroll', () => {
             const scrollTop = document.documentElement.scrollTop;
             const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
             const progress = (scrollTop / scrollHeight) * 100;
             document.getElementById('scroll-progress').style.width = progress + '%';
-
-            // Back to top button visibility
             const btn = document.getElementById('back-to-top');
             btn.style.display = scrollTop > 300 ? 'block' : 'none';
         });
-
-        // === Back to Top ===
         document.getElementById('back-to-top').addEventListener('click', () => {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
-
-        // === Dark/Light Mode Toggle ===
         const themeBtn = document.getElementById('theme-toggle');
         themeBtn.addEventListener('click', () => {
             document.body.classList.toggle('light-mode');
             themeBtn.textContent = document.body.classList.contains('light-mode') ? '☀️' : '🌙';
         });
-
-        // === Typing Animation ===
         const phrases = [
             'Jago Matematika 📐',
             'Gamers Sejati 🎮',
@@ -287,8 +255,6 @@
             setTimeout(typeEffect, isDeleting ? 60 : 100);
         }
         typeEffect();
-
-        // === Skill Bars Animation on Scroll ===
         const skillFills = document.querySelectorAll('.skill-fill');
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -302,7 +268,6 @@
 
         skillFills.forEach(fill => observer.observe(fill));
 
-        // === Fade In on Scroll ===
         const fadeEls = document.querySelectorAll('.card, .project-card, .contact-card, .skill-item');
         const fadeObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
